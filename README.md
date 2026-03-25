@@ -1,0 +1,2 @@
+# Ishga-joylashish-portali
+qwertyuiop[]
